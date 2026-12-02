@@ -1,12 +1,22 @@
+# Dependabot: revisión mensual, un solo PR agrupado por ecosistema.
+#
+# CONGELADO durante la evaluación de NASA Space Apps 2026: `open-pull-requests-limit: 0` apaga las
+# actualizaciones de versión. Las alertas y los PRs de SEGURIDAD siguen activos (tienen su propio límite).
+# Al publicarse los resultados, cambiar los tres `0` por `5` para reanudar la revisión mensual.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: "/"
     schedule: { interval: monthly }
+    open-pull-requests-limit: 0
     groups: { npm: { patterns: ["*"] } }
   - package-ecosystem: pip
     directory: "/apps/api"
     schedule: { interval: monthly }
+    open-pull-requests-limit: 0
+    groups: { pip: { patterns: ["*"] } }
   - package-ecosystem: github-actions
     directory: "/"
     schedule: { interval: monthly }
+    open-pull-requests-limit: 0
+    groups: { actions: { patterns: ["*"] } }

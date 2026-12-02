@@ -233,3 +233,9 @@ Registro de decisiones tomadas durante el evento. Una línea por decisión, con 
   entregados: sitio `https://spherex-honest.vercel.app`, video en Google Drive (demo.mp4 con marca de agua), repositorio
   público. A partir de aquí `main` se congela salvo correcciones críticas; la API de Modal queda con un contenedor
   activo hasta que termine la evaluación.
+
+- **2026-12-02 UTC** — Dependabot congelado hasta el fin de la evaluación: `open-pull-requests-limit: 0` en los tres
+  ecosistemas (npm, pip, GitHub Actions) apaga las actualizaciones de versión; las de seguridad siguen activas. Cada
+  ecosistema queda agrupado en un solo PR mensual para cuando se reanude. Se cierran los PRs #1–#4 y #6 (el #6 además
+  fallaba el job `web` del CI). La API de Modal mantiene un contenedor activo: el gasto acumulado es de ~1 USD sobre
+  55 USD de créditos (dato del panel de Modal reportado por el equipo).
