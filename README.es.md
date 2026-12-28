@@ -2,7 +2,7 @@
 
 *English version: [README.md](README.md).*
 
-**En vivo:** [https://spherex-honest.vercel.app](https://spherex-honest.vercel.app) · API: [https://hugo510--spherex-api-fastapi-app.us-east.modal.run/api/health](https://hugo510--spherex-api-fastapi-app.us-east.modal.run/api/health) · [Video demo](docs/demo/demo.mp4)
+**Estado de la demo** — El autor dio de baja la demo web. Puedes ver el [video de demostración](docs/demo/demo.mp4) o seguir las instrucciones de instalación local. Los enlaces de despliegue en las notas del proyecto documentan el entorno original del hackathon.
 
 **NASA Space Apps Challenge 2026 · reto "Planet X and SPHEREx" (Advanced) · construido el 14–15 de noviembre de 2026**
 
